@@ -1,0 +1,5 @@
+.category{background:#f7fafc;padding:12px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.category-header{display:flex;gap:10px;align-items:center}
+.add-btn{margin-left:auto}
+.widgets{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.no-w{color:#666;font-size:13px}

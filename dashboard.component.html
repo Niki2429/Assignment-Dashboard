@@ -1,0 +1,7 @@
+<div class="dashboard">
+  <div class="categories" *ngIf="categories$ | async as cats">
+    <div class="category-card" *ngFor="let c of cats">
+      <app-category [category]="c"></app-category>
+    </div>
+  </div>
+</div>

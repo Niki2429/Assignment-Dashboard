@@ -1,0 +1,36 @@
+{
+  "categories": [
+    {
+      "id": "cat1",
+      "name": "CSPM Executive Dashboard",
+      "widgetIds": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "cat2",
+      "name": "Security Overview",
+      "widgetIds": [
+        "w3"
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "id": "w1",
+      "name": "Total Assets",
+      "text": "Random text for Total Assets."
+    },
+    {
+      "id": "w2",
+      "name": "Open Issues",
+      "text": "Random text for Open Issues."
+    },
+    {
+      "id": "w3",
+      "name": "Last Scan",
+      "text": "Random text for Last Scan."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<aside class="manage">
+  <h3>Manage Categories</h3>
+
+  <div class="add-cat">
+    <input placeholder="New category name" [(ngModel)]="newCategoryName" />
+    <button (click)="createCategory()">Create</button>
+  </div>
+
+  <div class="categories-list">
+    <div *ngFor="let c of categories$ | async" class="cat-item" (click)="selectedCategoryId = c.id" [class.sel]="selectedCategoryId===c.id">
+      {{c.name}} <button (click)="store.removeCategory(c.id); $event.stopPropagation()">Delete</button>
+    </div>
+  </div>
+
+  <div *ngIf="selectedCategoryId" class="cat-editor">
+    <h4>Edit: {{ (categories$ | async)?.find(x=>x.id===selectedCategoryId)?.name }}</h4>
+
+    <input placeholder="Search widgets" [(ngModel)]="search" />
+
+    <div class="widget-checks">
+      <div *ngFor="let w of (widgets$ | async) | slice:0:999">
+        <label>
+          <input type="checkbox" [checked]="(categories$ | async)?.find(x=>x.id===selectedCategoryId)?.widgetIds.includes(w.id)" (change)="toggleWidget(selectedCategoryId, w.id)" />
+          {{w.name}}
+        </label>
+      </div>
+    </div>
+  </div>
+</aside>

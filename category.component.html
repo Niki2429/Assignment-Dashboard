@@ -1,0 +1,14 @@
+<div class="category">
+  <div class="category-header">
+    <h3>{{ category.name }}</h3>
+    <button class="add-btn" (click)="show = !show">+ Add Widget</button>
+    <button class="remove-cat" (click)="store.removeCategory(category.id)">Delete Category</button>
+  </div>
+
+  <app-add-widget *ngIf="show" [categoryId]="category.id" (close)="show=false"></app-add-widget>
+
+  <div class="widgets">
+    <app-widget *ngFor="let w of widgets" [widget]="w" (remove)="removeWidget($event)"></app-widget>
+    <div *ngIf="widgets.length===0" class="no-w">No widgets in this category.</div>
+  </div>
+</div>

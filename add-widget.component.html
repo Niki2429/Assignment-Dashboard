@@ -1,0 +1,8 @@
+<div class="add-widget">
+  <input placeholder="Widget name" [(ngModel)]="name" />
+  <textarea placeholder="Widget text" [(ngModel)]="text"></textarea>
+  <div class="actions">
+    <button (click)="submit()">Add</button>
+    <button (click)="close.emit()">Cancel</button>
+  </div>
+</div>
